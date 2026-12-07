@@ -27,7 +27,7 @@ Un vivero quiere describir su catálogo botánico antes de establecer fichas de 
 - [x] He definido qué representa una fila y qué no se puede inferir de ella.
 - [x] Puedo explicar NOIR y distinguir etiquetas de magnitudes.
 - [x] Voy a documentar vacíos y posibles anomalías antes de corregir nada.
-- [ ] Separaré medidas de centro y dispersión de la interpretación de negocio.
+- [x] Separaré medidas de centro y dispersión de la interpretación de negocio.
 - [ ] Prepararé gráficos univariantes con título, ejes, leyenda cuando corresponda y unidades.
 - [ ] Haré avances progresivos y dejaré el notebook ejecutable de principio a fin.
 - [ ] Guardaré conclusiones y limitaciones en un README de entrega.
