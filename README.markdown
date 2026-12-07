@@ -59,10 +59,13 @@ El dataset consta de **150 registros** completos (50 observaciones por especie) 
 
 ## 💡 Conclusiones de negocio
 
-* **Hallazgo 1 — Segmentación necesaria por especie:** Las dimensiones de sépalos y pétalos (`cm`) difieren de forma marcada entre *setosa*, *versicolor* y *virginica*; utilizar un único promedio global del vivero enmascara las características reales de cada variedad.
-* **Hallazgo 2 — Dispersión diferenciada y casos frontera:** El análisis conjunto de `std`, `IQR`, rangos (`min`–`max`) y gráficos univariantes muestra una alta concentración en el tramo central de cada especie, junto con valores extremos puntuales que merecen revisión antes de considerarse anomalías.
-* **Limitación:** Este estudio es estrictamente descriptivo sobre 150 registros y no incluye variables operativas de cultivo (lote, riego, sustrato, luz o edad de la planta) ni contrastes inferenciales que permitan establecer relaciones de causa-efecto.
-* **Acción descriptiva recomendada:** Implementar una ficha de referencia morfológica por especie con sus rangos habituales (`Q1`–`Q3` y `min`–`max` en `cm`) para el registro en vivero y auditar físicamente los ejemplares cuyos valores caigan en los extremos detectados.
+- **Hallazgos**: Diferencias de magnitudes entre especies: Las variables dimensionales(Sepal.Length, Sepal.Width, Petal.Length, Petal.Width) son representadas en (cm). Al desglosarlas según su especie (Species) presentan diferencias notorias, por lo que resumir todo el vivero con un único promedio global oculta el comportamiento de cada especie.
+
+- Variabilidad y valores extremos/singulares: Al comparar dispersión (std e IQR) y rangos (min - max) junto con los gráficos univariantes, se identifican valores que se alejan del núcleo central (incluido tramos con IQR bajo o nulo donde Q1 y Q3 estan muy próximoa).
+
+- **Limitación**: Revision necesaria ante valores singulares: Un valor extremo o alejado en el gráfico o en los percentiles no prueba por si solo un error de medición ni un fallo biológico; requiere constraste adicionales antes de clasificarse como anómalo.
+
+- **Acción descriptiva**: Lista de inspección manual de casos extremos: Marcar y revisar los ejemplares cuyos valores caigan en los extremos observados en los gráficos o tablas para verificar su registro y medida en planta. 
 
 ---
 
